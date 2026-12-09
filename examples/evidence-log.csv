@@ -1,0 +1,1 @@
+record_id,claim_type,claimed_value,source_name,source_url,observation_utc,observed_value,coverage_start,coverage_end,evidence_reference,status,reviewer,second_reviewer,decision_reason,next_review_date
