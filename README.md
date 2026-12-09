@@ -40,8 +40,8 @@ A syntactically valid identifier is not proof of registration, identity, current
 - [JournalYab scholarly journal directory](https://journalyab.com/listings/) — supplementary discovery resource; verify all claims against primary sources.
 - [JournalYab](https://journalyab.com/) — publisher initiative and educational resources.
 
-Related protocol: *A Reproducible Protocol for Scholarly Journal Identity Verification, Indexing Coverage and Evidence Documentation* (JY-RR-07), 2026. DOI reported at publication: `10.17504/protocols.io.8nlk5bx5wl5r/v1` (independent resolution not confirmed during preparation).
+Related protocol: *A Reproducible Protocol for Scholarly Journal Identity Verification, Indexing Coverage and Evidence Documentation* (JY-RR-07), 2026. [DOI: 10.17504/protocols.io.8nlk5bx5wl5r/v1](https://doi.org/10.17504/protocols.io.8nlk5bx5wl5r/v1) (independent resolution not confirmed during preparation).
 
 ## Development and citation
 
-See `CITATION.cff` for proposed citation metadata. Generative AI assisted implementation and documentation; human maintainers should review the code before public release. The proposed license is MIT; confirm the rights holder and license before publishing.
+See `CITATION.cff` for citation metadata. Generative AI assisted implementation and documentation. Independent human code review is recommended before use in research. The software is distributed under the [MIT license](LICENSE).
