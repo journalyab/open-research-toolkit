@@ -1,0 +1,5 @@
+title,issn,eissn,publisher,website
+Synthetic journal A,1234-5679,,Example publisher,https://example.org/a
+Synthetic journal B,,12345679,Example publisher,https://example.org/b
+Synthetic journal C,1234-5678,,,not-a-url
+Synthetic journal D,,,,
